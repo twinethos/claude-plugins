@@ -67,4 +67,5 @@ All tools are read-only.
 
 Informational data only — not legal advice. Rules are not reviewed by a lawyer one by one (the terms and this notice cover the data); recommended guardrails (tier recommended_guardrail) are TwinEthos's opinion, not law. Detection findings are evidence, not legal conclusions.
 
-© FloatingKey LLC. All rights reserved.
+© FloatingKey LLC. The files in this repository are under the MIT licence (`LICENSE`); the TwinEthos server and
+data they connect to are not.

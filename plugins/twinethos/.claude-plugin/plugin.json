@@ -1,5 +1,6 @@
 {
   "name": "twinethos",
+  "version": "1.0.0",
   "displayName": "TwinEthos",
   "description": "AI laws, standards and guardrails for your code: cited rules, dates and the guards to build.",
   "author": {
@@ -15,6 +16,7 @@
     "guardrails",
     "mcp"
   ],
+  "license": "MIT",
   "icon": "./twinethos-shield.png",
   "documentationUrl": "https://www.twinethos.com/docs/how-to-use/",
   "privacyPolicyUrl": "https://www.twinethos.com/terms/#privacy",
