@@ -1,0 +1,22 @@
+{
+  "name": "twinethos",
+  "displayName": "TwinEthos",
+  "description": "AI laws, standards and guardrails for your code: cited rules, dates and the guards to build.",
+  "author": {
+    "name": "FloatingKey LLC",
+    "url": "https://www.twinethos.com"
+  },
+  "homepage": "https://www.twinethos.com/docs/quickstart/",
+  "repository": "https://github.com/twinethos/claude-plugins",
+  "keywords": [
+    "ai-law",
+    "ai-regulation",
+    "eu-ai-act",
+    "guardrails",
+    "mcp"
+  ],
+  "icon": "./twinethos-shield.png",
+  "documentationUrl": "https://www.twinethos.com/docs/how-to-use/",
+  "privacyPolicyUrl": "https://www.twinethos.com/terms/#privacy",
+  "termsOfServiceUrl": "https://www.twinethos.com/terms/"
+}

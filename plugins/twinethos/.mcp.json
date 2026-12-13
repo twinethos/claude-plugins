@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "twinethos": {
+      "type": "http",
+      "url": "https://api.twinethos.com/mcp"
+    }
+  }
+}

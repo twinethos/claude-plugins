@@ -1,0 +1,15 @@
+{
+  "name": "twinethos",
+  "description": "AI laws, standards and guardrails for your code: cited rules, dates and the guards to build.",
+  "owner": {
+    "name": "FloatingKey LLC",
+    "url": "https://www.twinethos.com"
+  },
+  "plugins": [
+    {
+      "name": "twinethos",
+      "source": "./plugins/twinethos",
+      "description": "AI laws, standards and guardrails for your code: cited rules, dates and the guards to build."
+    }
+  ]
+}
