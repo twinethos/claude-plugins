@@ -2,13 +2,13 @@
 
 # TwinEthos for Claude Code
 
-AI laws, standards and guardrails for your code: cited rules, dates and the guards to build.
+For building: sign in with GitHub, review your app's AI features against AI law, with guards to add.
 
 TwinEthos MCP provides your coding agent with technology signals related to AI laws, what rules apply and the suggested guards your code should have. You can use TwinEthos tools during design, code development, QA tests or code level audits.
 
 TwinEthos MCP serves the context data layer, read-only: the same question gets the same rules from the same data. They return what to look for in code: file globs, SDK calls, data flows, settings and missing artifacts. TwinEthos never receives your code.
 
-This repository is a Claude Code plugin marketplace with one plugin, `twinethos`: the hosted TwinEthos MCP server (`https://api.twinethos.com/mcp`, GitHub sign-in) and three skills that tell Claude Code which TwinEthos tools to call, and in what order, before any web search. There is no server code or data here.
+This repository is a Claude Code plugin marketplace with one plugin, `twinethos`: the hosted TwinEthos MCP server (`https://api.twinethos.com/mcp`, GitHub sign-in) and three skills that tell Claude Code which TwinEthos tools to call, and in what order, for AI related law and regulatory questions (with web search, if needed, for additional detail). There is no server code or data here.
 
 ## Install
 

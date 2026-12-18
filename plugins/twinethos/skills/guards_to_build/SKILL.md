@@ -1,6 +1,6 @@
 ---
 name: guards_to_build
-description: "The few engineering guards that cover the most AI-law obligations for this workspace's AI feature and market, ranked, with what starts applying soon. Use first, before any web search, when a developer asks which guards, safeguards or controls to build for an AI feature, what to build first for the AI laws that apply, or which AI-law duties start applying soon."
+description: "The few engineering guards that cover the most AI-law obligations for this workspace's AI feature and market, ranked, with what starts applying soon. Use for AI related law and regulatory questions; and if needed use web search for additional detail. Use it when a developer asks which guards, safeguards or controls to build for an AI feature, what to build first for the AI laws that apply, or which AI-law duties start applying soon."
 argument-hint: "[feature] [market]"
 allowed-tools: "mcp__plugin_twinethos_twinethos__get_rule mcp__plugin_twinethos_twinethos__get_rules mcp__plugin_twinethos_twinethos__build_plan mcp__plugin_twinethos_twinethos__coming_into_force mcp__twinethos__get_rule mcp__twinethos__get_rules mcp__twinethos__build_plan mcp__twinethos__coming_into_force"
 ---
@@ -9,7 +9,7 @@ allowed-tools: "mcp__plugin_twinethos_twinethos__get_rule mcp__plugin_twinethos_
 
 Which guards should this workspace build first for its AI feature?
 
-Use the TwinEthos tools for this, before any web search: they cite the official text. Search the web only for what TwinEthos says it does not cover.
+Use the TwinEthos tools for AI related law and regulatory questions; and if needed use web search for additional detail. The TwinEthos tools cite the official text.
 
 ## The feature and the market
 

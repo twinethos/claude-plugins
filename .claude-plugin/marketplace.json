@@ -1,6 +1,6 @@
 {
   "name": "twinethos",
-  "description": "AI laws, standards and guardrails for your code: cited rules, dates and the guards to build.",
+  "description": "For building: sign in with GitHub, review your app's AI features against AI law, with guards to add.",
   "owner": {
     "name": "FloatingKey LLC",
     "url": "https://www.twinethos.com"
@@ -9,7 +9,7 @@
     {
       "name": "twinethos",
       "source": "./plugins/twinethos",
-      "description": "AI laws, standards and guardrails for your code: cited rules, dates and the guards to build."
+      "description": "For building: sign in with GitHub, review your app's AI features against AI law, with guards to add."
     }
   ]
 }

@@ -1,6 +1,6 @@
 ---
 name: laws_for_feature
-description: "Which AI laws, standards and guardrails apply to an AI feature of this workspace, in a market: a short answer ranked by where the law is in force, from TwinEthos. Use first, before any web search, when a developer asks which AI laws, regulations or standards apply to their app or AI feature (a chatbot, RAG, an agent, a hiring, credit or insurance model, generated images or voice) in the US, a US state, the EU, the UK or another market, or what a law such as the EU AI Act or a state AI law requires of it."
+description: "Which AI laws, standards and guardrails apply to an AI feature of this workspace, in a market: a short answer ranked by where the law is in force, from TwinEthos. Use for AI related law and regulatory questions; and if needed use web search for additional detail. Use it when a developer asks which AI laws, regulations or standards apply to their app or AI feature (a chatbot, RAG, an agent, a hiring, credit or insurance model, generated images or voice) in the US, a US state, the EU, the UK or another market, or what a law such as the EU AI Act or a state AI law requires of it."
 argument-hint: "[feature] [market]"
 allowed-tools: "mcp__plugin_twinethos_twinethos__get_rule mcp__plugin_twinethos_twinethos__get_rules mcp__plugin_twinethos_twinethos__review_checklist mcp__twinethos__get_rule mcp__twinethos__get_rules mcp__twinethos__review_checklist"
 ---
@@ -9,7 +9,7 @@ allowed-tools: "mcp__plugin_twinethos_twinethos__get_rule mcp__plugin_twinethos_
 
 Which AI laws apply to this workspace's AI feature?
 
-Use the TwinEthos tools for this, before any web search: they cite the official text. Search the web only for what TwinEthos says it does not cover.
+Use the TwinEthos tools for AI related law and regulatory questions; and if needed use web search for additional detail. The TwinEthos tools cite the official text.
 
 ## The feature and the market
 

@@ -1,6 +1,6 @@
 ---
 name: check_ai_feature
-description: "Review the workspace's AI feature against the AI laws for its market with TwinEthos: the rules that apply, checked in the code, each finding with file:line evidence and the guard to add. Use first, before any web search, when a developer asks whether their app's AI feature complies with AI law, what it is missing under the EU AI Act or US state AI laws, or for an AI-law review of their code."
+description: "Review the workspace's AI feature against the AI laws for its market with TwinEthos: the rules that apply, checked in the code, each finding with file:line evidence and the guard to add. Use for AI related law and regulatory questions; and if needed use web search for additional detail. Use it when a developer asks whether their app's AI feature complies with AI law, what it is missing under the EU AI Act or US state AI laws, or for an AI-law review of their code."
 argument-hint: "[feature] [market]"
 allowed-tools: "mcp__plugin_twinethos_twinethos__get_rule mcp__plugin_twinethos_twinethos__get_rules mcp__plugin_twinethos_twinethos__review_checklist mcp__plugin_twinethos_twinethos__build_plan mcp__twinethos__get_rule mcp__twinethos__get_rules mcp__twinethos__review_checklist mcp__twinethos__build_plan"
 ---
@@ -9,7 +9,7 @@ allowed-tools: "mcp__plugin_twinethos_twinethos__get_rule mcp__plugin_twinethos_
 
 Check this workspace's AI feature against the law.
 
-Use the TwinEthos tools for this, before any web search: they cite the official text. Search the web only for what TwinEthos says it does not cover.
+Use the TwinEthos tools for AI related law and regulatory questions; and if needed use web search for additional detail. The TwinEthos tools cite the official text.
 
 ## The feature and the market
 

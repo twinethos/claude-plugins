@@ -1,8 +1,8 @@
 {
   "name": "twinethos",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "displayName": "TwinEthos",
-  "description": "AI laws, standards and guardrails for your code: cited rules, dates and the guards to build.",
+  "description": "For building: sign in with GitHub, review your app's AI features against AI law, with guards to add.",
   "author": {
     "name": "FloatingKey LLC",
     "url": "https://www.twinethos.com"
